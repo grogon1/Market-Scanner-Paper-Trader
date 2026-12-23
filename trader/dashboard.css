@@ -1,0 +1,30 @@
+:root {
+ color-scheme:dark; --bg:#070b12; --bg-2:#0e1420; --line:rgba(148,163,184,.18);
+ --text:#f1f5f9; --muted:#94a3b8; --green:#10b981; --red:#f43f5e; --amber:#f59e0b; --cyan:#38bdf8;
+}
+* { box-sizing:border-box; }
+body { margin:0; font:15px/1.45 system-ui,sans-serif; background:radial-gradient(ellipse at top, #10243a, var(--bg) 60%);color:var(--text); }
+header,main {width:min(1120px,calc(100% - 2rem));margin:auto}
+header {display:flex;justify-content:space-between;align-items:end;gap:1rem;padding:1.55rem 0 .8rem}
+h1 {font-size:1.7rem;margin:0;font-weight:720;letter-spacing:-.03em}
+h2 {font-size:1rem;margin:0 0 .4rem}
+.eyebrow {color:var(--cyan);font-size:.72rem;letter-spacing:.1em;font-weight:700;margin:0}
+.tag,.ev-count-badge {border:1px solid var(--line);border-radius:999px;color:var(--cyan);padding:.25rem .6rem;font-size:.73rem}
+.cards {display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin:.5rem 0 1rem}
+.card,.panel {background:var(--bg-2);border:1px solid var(--line);border-radius:15px;padding:1rem;box-shadow:0 8px 24px #0003}
+.card span {color:var(--muted);font-size:.76rem;display:block;text-transform:uppercase;letter-spacing:.04em}
+.card strong {display:block;margin-top:.3rem;font-size:1.45rem;font-variant-numeric:tabular-nums}
+.panel {margin:0 0 .9rem}
+.muted {color:var(--muted);font-size:.84rem;margin:.2rem 0 .7rem}
+.scroll {overflow:auto}
+table {border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td {padding:.57rem .55rem;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th {color:var(--muted);font-weight:600;font-size:.73rem;text-transform:uppercase}
+td:first-child {white-space:normal;min-width:9rem}
+#curve {display:block;width:100%;height:auto;max-height:250px}
+.curve-grid {stroke:#314158;stroke-width:1}
+.curve-line {fill:none;stroke:var(--green);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.curve-label {fill:var(--muted);font-size:12px}
+.error {color:var(--red)}
+.error:empty {display:none}
+@media (max-width:660px) {.cards {grid-template-columns:repeat(2,1fr)} header {align-items:start;flex-direction:column;gap:.3rem} .card strong {font-size:1.2rem}th,td {padding:.4rem}}

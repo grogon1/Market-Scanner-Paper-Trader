@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paper Market · Dashboard</title>
+  <link rel="stylesheet" href="/dashboard.css">
+  <script defer src="/dashboard.js"></script>
+</head>
+<body>
+<header><div><p class="eyebrow">MARKET SCANNER / PAPER TRADER</p><h1>Paper Market</h1></div><p class="tag">Simulation only · No live orders</p></header>
+<main>
+  <p id="error" class="error" role="status"></p>
+  <div class="cards">
+    <article class="card"><span>Equity</span><strong id="equity">—</strong></article>
+    <article class="card"><span>Cash</span><strong id="cash">—</strong></article>
+    <article class="card"><span>Unique alerts</span><strong id="eventCount">—</strong></article>
+    <article class="card"><span>Closed paper trades</span><strong id="tradeCount">—</strong></article>
+  </div>
+  <section class="panel"><h2>Equity curve</h2><p class="muted">Simulated marked equity, including reserved collateral</p><svg id="curve" role="img" aria-label="Paper equity curve" viewBox="0 0 760 220"></svg></section>
+  <section class="panel"><h2>Alerts <span id="alertBadge" class="ev-count-badge"></span></h2>
+  <p class="muted">Canonical event IDs suppress duplicates. Official confirmations appear as distinct upgrades.</p>
+  <div class="scroll"><table><thead><tr><th>Title</th><th>Status</th><th>Type</th><th>Asset</th><th>Paper decision</th></tr></thead><tbody id="events"></tbody></table></div></section>
+  <section class="panel"><h2>Open positions</h2><div class="scroll"><table><thead><tr><th>Asset</th><th>Direction</th><th>Entry</th><th>Mark</th></tr></thead><tbody id="positions"></tbody></table></div></section>
+  <section class="panel"><h2>Closed paper trades</h2><div class="scroll"><table><thead><tr><th>Asset</th><th>Direction</th><th>Entry</th><th>Exit</th><th>P&amp;L</th><th>Reason</th></tr></thead><tbody id="trades"></tbody></table></div></section>
+  <p class="muted">Not investment advice. Costs and fills are modeled assumptions; results are not live returns.</p>
+</main>
+</body></html>
