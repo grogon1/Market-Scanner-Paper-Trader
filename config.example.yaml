@@ -1,0 +1,18 @@
+{
+  "max_age_minutes": 60,
+  "min_impact": 5,
+  "min_credibility": 6,
+  "starting_cash": 10000,
+  "risk_per_trade": 0.005,
+  "stop_pct": 0.03,
+  "take_pct": 0.06,
+  "max_position_pct": 0.10,
+  "max_exposure": 0.50,
+  "fee_rate": 0.001,
+  "slippage": 0.001,
+  "daily_loss_limit": 0.03,
+  "min_notional": 10,
+  "equity_assets": ["EXAMPLE"],
+  "rss_urls": [],
+  "max_hold_minutes": 120
+}
