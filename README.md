@@ -1,5 +1,7 @@
 # Market Scanner & Paper-Trader
 
+**[Project ecosystem showcase](https://showcase-gallery.replit.app/)** — discover this scanner and paper trader alongside [BotHub](https://github.com/grogon1/BotHub), with its synthetic interactive monitoring demo, and [BotControl MCP](https://github.com/grogon1/BotControl-MCP).
+
 ![Synthetic dashboard preview generated from the offline demo](docs/screenshots/demo-dashboard.svg)
 
 *Illustrative dashboard preview generated from the actual offline demo output; not a screenshot of a real account or deployment.*
