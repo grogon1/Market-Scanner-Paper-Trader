@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="760" viewBox="0 0 1180 760">
+<title>Synthetic offline paper market demo dashboard preview</title>
+<rect width="1180" height="760" fill="#070b12"/>
+<text x="34" y="34" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="13" font-weight="700">MARKET SCANNER / PAPER TRADER</text>
+<text x="34" y="65" fill="#f1f5f9" font-family="system-ui, sans-serif" font-size="30" font-weight="700">Paper Market</text>
+<rect x="850" y="29" width="296" height="36" rx="18" fill="#0e1420" stroke="#283548"/>
+<text x="864" y="51" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Synthetic preview · Simulation only</text>
+<rect x="34" y="91" width="270" height="90" rx="15" fill="#0e1420" stroke="#283548"/>
+<text x="50" y="118" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12" font-weight="600">EQUITY</text>
+<text x="50" y="154" fill="#f1f5f9" font-family="system-ui, sans-serif" font-size="26" font-weight="700">10,065.79</text>
+<rect x="315" y="91" width="270" height="90" rx="15" fill="#0e1420" stroke="#283548"/>
+<text x="331" y="118" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12" font-weight="600">CASH</text>
+<text x="331" y="154" fill="#f1f5f9" font-family="system-ui, sans-serif" font-size="26" font-weight="700">10,065.79</text>
+<rect x="596" y="91" width="270" height="90" rx="15" fill="#0e1420" stroke="#283548"/>
+<text x="612" y="118" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12" font-weight="600">UNIQUE ALERTS</text>
+<text x="612" y="154" fill="#f1f5f9" font-family="system-ui, sans-serif" font-size="26" font-weight="700">3</text>
+<rect x="877" y="91" width="270" height="90" rx="15" fill="#0e1420" stroke="#283548"/>
+<text x="893" y="118" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12" font-weight="600">CLOSED PAPER TRADES</text>
+<text x="893" y="154" fill="#f1f5f9" font-family="system-ui, sans-serif" font-size="26" font-weight="700">1</text>
+<rect x="34" y="199" width="1112" height="230" rx="15" fill="#0e1420" stroke="#283548"/>
+<text x="52" y="226" fill="#f1f5f9" font-family="system-ui, sans-serif" font-size="17" font-weight="650">Equity curve</text>
+<text x="52" y="247" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13" font-weight="400">Simulated marked equity, including reserved collateral</text>
+<line x1="146" y1="390.0" x2="1101" y2="390.0" stroke="#283548"/>
+<text x="52" y="394.0" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12" font-weight="400">9,998.00</text>
+<line x1="146" y1="327.5" x2="1101" y2="327.5" stroke="#283548"/>
+<text x="52" y="331.5" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12" font-weight="400">10,031.90</text>
+<line x1="146" y1="265.0" x2="1101" y2="265.0" stroke="#283548"/>
+<text x="52" y="269.0" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12" font-weight="400">10,065.79</text>
+<polyline points="146.00,390.00 623.50,371.58 1101.00,265.00" fill="none" stroke="#10b981" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1101.0" cy="265.0" r="5" fill="#10b981"/>
+<text x="146" y="414" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12" font-weight="400">First mark</text>
+<text x="1055" y="414" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12" font-weight="400">Latest</text>
+<rect x="34" y="443" width="1112" height="190" rx="15" fill="#0e1420" stroke="#283548"/>
+<text x="52" y="469" fill="#f1f5f9" font-family="system-ui, sans-serif" font-size="17" font-weight="650">Alerts · 3 unique</text>
+<text x="52" y="492" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11" font-weight="600">TITLE</text>
+<text x="520" y="492" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11" font-weight="600">STATUS</text>
+<text x="665" y="492" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11" font-weight="600">TYPE</text>
+<text x="790" y="492" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11" font-weight="600">ASSET</text>
+<text x="925" y="492" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11" font-weight="600">PAPER DECISION</text>
+<line x1="52" y1="504" x2="1128" y2="504" stroke="#283548"/>
+<text x="52" y="518" fill="#f1f5f9" font-family="system-ui, sans-serif" font-size="14" font-weight="400">Example market notice</text>
+<text x="520" y="518" fill="#f1f5f9" font-family="system-ui, sans-serif" font-size="14" font-weight="400">RUMOR</text>
+<text x="665" y="518" fill="#f1f5f9" font-family="system-ui, sans-serif" font-size="14" font-weight="400">alert</text>
+<text x="790" y="518" fill="#f1f5f9" font-family="system-ui, sans-serif" font-size="14" font-weight="400">EXAMPLE</text>
+<text x="925" y="518" fill="#f1f5f9" font-family="system-ui, sans-serif" font-size="14" font-weight="400">watchlist</text>
+<line x1="52" y1="538" x2="1128" y2="538" stroke="#283548"/>
+<text x="52" y="552" fill="#f1f5f9" font-family="system-ui, sans-serif" font-size="14" font-weight="400">Example supplier confirms update</text>
+<text x="520" y="552" fill="#f1f5f9" font-family="system-ui, sans-serif" font-size="14" font-weight="400">OFFICIAL</text>
+<text x="665" y="552" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="14" font-weight="400">upgrade</text>
+<text x="790" y="552" fill="#f1f5f9" font-family="system-ui, sans-serif" font-size="14" font-weight="400">EXAMPLE</text>
+<text x="925" y="552" fill="#f1f5f9" font-family="system-ui, sans-serif" font-size="14" font-weight="400">duplicate_topic</text>
+<line x1="52" y1="572" x2="1128" y2="572" stroke="#283548"/>
+<text x="52" y="586" fill="#f1f5f9" font-family="system-ui, sans-serif" font-size="14" font-weight="400">Example supply update</text>
+<text x="520" y="586" fill="#f1f5f9" font-family="system-ui, sans-serif" font-size="14" font-weight="400">RUMOR</text>
+<text x="665" y="586" fill="#f1f5f9" font-family="system-ui, sans-serif" font-size="14" font-weight="400">alert</text>
+<text x="790" y="586" fill="#f1f5f9" font-family="system-ui, sans-serif" font-size="14" font-weight="400">EXAMPLE</text>
+<text x="925" y="586" fill="#f1f5f9" font-family="system-ui, sans-serif" font-size="14" font-weight="400">opened</text>
+<rect x="34" y="645" width="1112" height="83" rx="15" fill="#0e1420" stroke="#283548"/>
+<text x="52" y="672" fill="#f1f5f9" font-family="system-ui, sans-serif" font-size="17" font-weight="650">Closed paper trade</text>
+<text x="52" y="700" fill="#f1f5f9" font-family="system-ui, sans-serif" font-size="14" font-weight="400">EXAMPLE · LONG · Entry 100.10 · Exit 106.89</text>
+<text x="816" y="700" fill="#10b981" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Modeled P&amp;L 65.79 · take</text>
+<text x="34" y="749" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11" font-weight="400">Generated from deterministic local demo output; all events and prices are fictional.</text>
+</svg>
